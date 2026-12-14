@@ -1,0 +1,937 @@
+[
+  {
+    "name": "Earnest",
+    "type": "Student lending",
+    "boards": [
+      [
+        "g",
+        "earnest"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Hometap",
+    "type": "Home equity & mortgage",
+    "boards": [
+      [
+        "g",
+        "hometap"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "dv01",
+    "type": "Capital markets & investing",
+    "boards": [
+      [
+        "g",
+        "dv01"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Pagaya",
+    "type": "Capital markets & investing",
+    "boards": [
+      [
+        "g",
+        "pagaya"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Upgrade",
+    "type": "Consumer lending",
+    "boards": [
+      [
+        "g",
+        "upgrade"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Figure",
+    "type": "Home equity & mortgage",
+    "boards": [
+      [
+        "g",
+        "figure"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Oportun",
+    "type": "Consumer lending",
+    "boards": [
+      [
+        "g",
+        "oportun"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Upstart",
+    "type": "Consumer lending",
+    "boards": [
+      [
+        "g",
+        "upstart"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "SoFi",
+    "type": "Consumer lending",
+    "boards": [
+      [
+        "g",
+        "sofi"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Affirm",
+    "type": "Consumer lending",
+    "boards": [
+      [
+        "g",
+        "affirm"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Aven",
+    "type": "Home equity & mortgage",
+    "boards": [
+      [
+        "a",
+        "aven"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Dave",
+    "type": "Consumer lending",
+    "boards": [
+      [
+        "a",
+        "dave"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Prosper Marketplace",
+    "type": "Consumer lending",
+    "boards": [
+      [
+        "l",
+        "prosper"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Fundrise",
+    "type": "Capital markets & investing",
+    "boards": [
+      [
+        "l",
+        "fundrise"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Tala",
+    "type": "Consumer lending",
+    "boards": [
+      [
+        "l",
+        "tala"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "GoodLeap",
+    "type": "Home equity & mortgage",
+    "boards": [
+      [
+        "l",
+        "goodleap"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Current",
+    "type": "Banking & cards",
+    "boards": [
+      [
+        "g",
+        "current"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Databento",
+    "type": "Capital markets & investing",
+    "boards": [
+      [
+        "g",
+        "databento"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Clear Street",
+    "type": "Capital markets & investing",
+    "boards": [
+      [
+        "g",
+        "clearstreet"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Carta",
+    "type": "Capital markets & investing",
+    "boards": [
+      [
+        "g",
+        "carta"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Mercury",
+    "type": "Banking & cards",
+    "boards": [
+      [
+        "g",
+        "mercury"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Parafin",
+    "type": "Business lending",
+    "boards": [
+      [
+        "a",
+        "parafin"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Robinhood",
+    "type": "Capital markets & investing",
+    "boards": [
+      [
+        "g",
+        "robinhood"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Wayflyer",
+    "type": "Business lending",
+    "boards": [
+      [
+        "a",
+        "wayflyer"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "iCapital Network",
+    "type": "Capital markets & investing",
+    "boards": [
+      [
+        "g",
+        "icapitalnetwork"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Lead Bank",
+    "type": "Banking & cards",
+    "boards": [
+      [
+        "a",
+        "leadbank"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Chime",
+    "type": "Banking & cards",
+    "boards": [
+      [
+        "g",
+        "chime"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Flex",
+    "type": "Business lending",
+    "boards": [
+      [
+        "a",
+        "flex"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Cardless",
+    "type": "Banking & cards",
+    "boards": [
+      [
+        "a",
+        "cardless"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "AngelList",
+    "type": "Capital markets & investing",
+    "boards": [
+      [
+        "l",
+        "angellist"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Brex",
+    "type": "Banking & cards",
+    "boards": [
+      [
+        "g",
+        "brex"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Persona",
+    "type": "Fintech infrastructure",
+    "boards": [
+      [
+        "a",
+        "persona"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Rain",
+    "type": "Payments",
+    "boards": [
+      [
+        "a",
+        "rain"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Melio",
+    "type": "Payments",
+    "boards": [
+      [
+        "g",
+        "melio"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "BILL",
+    "type": "Payments",
+    "boards": [
+      [
+        "g",
+        "billcom"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Ramp",
+    "type": "Fintech infrastructure",
+    "boards": [
+      [
+        "a",
+        "ramp"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Airwallex",
+    "type": "Payments",
+    "boards": [
+      [
+        "a",
+        "airwallex"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Block",
+    "type": "Payments",
+    "boards": [
+      [
+        "g",
+        "block"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Stripe",
+    "type": "Payments",
+    "boards": [
+      [
+        "g",
+        "stripe"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Salient",
+    "type": "Fintech infrastructure",
+    "boards": [
+      [
+        "a",
+        "salient"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Plaid",
+    "type": "Fintech infrastructure",
+    "boards": [
+      [
+        "a",
+        "plaid"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Public",
+    "type": "Capital markets & investing",
+    "boards": [
+      [
+        "g",
+        "public"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Nova Credit",
+    "type": "Fintech infrastructure",
+    "boards": [
+      [
+        "g",
+        "novacredit"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Kalshi",
+    "type": "Capital markets & investing",
+    "boards": [
+      [
+        "g",
+        "kalshi"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Fireblocks",
+    "type": "Digital assets",
+    "boards": [
+      [
+        "g",
+        "fireblocks"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Gemini",
+    "type": "Digital assets",
+    "boards": [
+      [
+        "g",
+        "gemini"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Securitize",
+    "type": "Digital assets",
+    "boards": [
+      [
+        "g",
+        "securitize"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Betterment",
+    "type": "Capital markets & investing",
+    "boards": [
+      [
+        "g",
+        "betterment"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Coalition",
+    "type": "Insurance",
+    "boards": [
+      [
+        "g",
+        "coalition"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Pie Insurance",
+    "type": "Insurance",
+    "boards": [
+      [
+        "g",
+        "pieinsurance"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Wealthfront",
+    "type": "Capital markets & investing",
+    "boards": [
+      [
+        "l",
+        "wealthfront"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Coinbase",
+    "type": "Digital assets",
+    "boards": [
+      [
+        "g",
+        "coinbase"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Monarch",
+    "type": "Personal finance",
+    "boards": [
+      [
+        "a",
+        "monarchmoney"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Superstate",
+    "type": "Digital assets",
+    "boards": [
+      [
+        "l",
+        "superstate"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Happy Money",
+    "type": "Consumer lending",
+    "boards": [
+      [
+        "g",
+        "happymoney"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Highnote",
+    "type": "Fintech infrastructure",
+    "boards": [
+      [
+        "g",
+        "highnote"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Mission Lane",
+    "type": "Banking & cards",
+    "boards": [
+      [
+        "g",
+        "missionlane"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Credible",
+    "type": "Consumer lending",
+    "boards": [
+      [
+        "g",
+        "credible"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Gusto",
+    "type": "Fintech infrastructure",
+    "boards": [
+      [
+        "g",
+        "gusto"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Consensys",
+    "type": "Digital assets",
+    "boards": [
+      [
+        "g",
+        "consensys"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "BitGo",
+    "type": "Digital assets",
+    "boards": [
+      [
+        "g",
+        "bitgo"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Ripple",
+    "type": "Digital assets",
+    "boards": [
+      [
+        "g",
+        "ripple"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Adyen",
+    "type": "Payments",
+    "boards": [
+      [
+        "g",
+        "adyen"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Toast",
+    "type": "Payments",
+    "boards": [
+      [
+        "g",
+        "toast"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "OpenSea",
+    "type": "Digital assets",
+    "boards": [
+      [
+        "a",
+        "opensea"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Bastion",
+    "type": "Digital assets",
+    "boards": [
+      [
+        "a",
+        "bastion"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Greenboard",
+    "type": "Fintech infrastructure",
+    "boards": [
+      [
+        "a",
+        "greenboard"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Evervault",
+    "type": "Fintech infrastructure",
+    "boards": [
+      [
+        "a",
+        "evervault"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Acorns",
+    "type": "Personal finance",
+    "boards": [
+      [
+        "a",
+        "acorns"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Carvana",
+    "type": "Auto finance",
+    "boards": [
+      [
+        "g",
+        "carvana"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "LayerZero",
+    "type": "Digital assets",
+    "boards": [
+      [
+        "g",
+        "layerzerolabs"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Nayya",
+    "type": "Insurance",
+    "boards": [
+      [
+        "g",
+        "nayya"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Vestwell",
+    "type": "Capital markets & investing",
+    "boards": [
+      [
+        "g",
+        "vestwell"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "LendingTree",
+    "type": "Consumer lending",
+    "boards": [
+      [
+        "g",
+        "lendingtree"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Enova",
+    "type": "Consumer lending",
+    "boards": [
+      [
+        "g",
+        "enova"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Human Interest",
+    "type": "Capital markets & investing",
+    "boards": [
+      [
+        "g",
+        "humaninterest"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Kastle",
+    "type": "Home equity & mortgage",
+    "boards": [
+      [
+        "a",
+        "kastle"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Numeric",
+    "type": "Fintech infrastructure",
+    "boards": [
+      [
+        "a",
+        "numeric"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Bretton AI",
+    "type": "Fintech infrastructure",
+    "boards": [
+      [
+        "a",
+        "brettonai"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Campfire",
+    "type": "Fintech infrastructure",
+    "boards": [
+      [
+        "a",
+        "campfire"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "TIFIN",
+    "type": "Capital markets & investing",
+    "boards": [
+      [
+        "g",
+        "tifin"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Honeycomb Insurance",
+    "type": "Insurance",
+    "boards": [
+      [
+        "g",
+        "honeycombinsurance"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Angelo, Gordon & Co., LP",
+    "type": "Fintech",
+    "boards": [
+      [
+        "g",
+        "tpgcareers"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Pagaya Technologies Ltd.",
+    "type": "Fintech",
+    "boards": [
+      [
+        "g",
+        "pagayais"
+      ]
+    ],
+    "domain": ""
+  },
+  {
+    "name": "Mercury Financial",
+    "type": "Fintech",
+    "boards": [
+      [
+        "g",
+        "mercury"
+      ]
+    ],
+    "domain": ""
+  }
+]

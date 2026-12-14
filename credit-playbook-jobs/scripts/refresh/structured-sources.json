@@ -1,0 +1,630 @@
+{
+  "greenhouse": [
+    {
+      "name": "Point72",
+      "type": "Hedge Funds",
+      "board": "point72"
+    },
+    {
+      "name": "TPG",
+      "type": "Alternative Asset Managers",
+      "board": "tpgcareers"
+    },
+    {
+      "name": "TPG Angelo Gordon",
+      "type": "Alternative Asset Managers",
+      "board": "angelogordon"
+    },
+    {
+      "name": "KBRA",
+      "type": "Rating Agencies",
+      "board": "krollbondratingagency"
+    },
+    {
+      "name": "Sixth Street",
+      "type": "Alternative Asset Managers",
+      "board": "sixthstreet"
+    },
+    {
+      "name": "Citadel",
+      "type": "Hedge Funds",
+      "board": "citadel"
+    },
+    {
+      "name": "Millennium",
+      "type": "Hedge Funds",
+      "board": "millennium"
+    },
+    {
+      "name": "Fortress",
+      "type": "Alternative Asset Managers",
+      "board": "fortressinvestmentgroup"
+    },
+    {
+      "name": "Castlelake",
+      "type": "Alternative Asset Managers",
+      "board": "castlelake"
+    },
+    {
+      "name": "KKR",
+      "type": "Alternative Asset Managers",
+      "board": "kkr"
+    },
+    {
+      "name": "Waterfall Asset Management",
+      "type": "Alternative Asset Managers",
+      "board": "waterfallassetmanagement"
+    },
+    {
+      "name": "Obra Capital",
+      "type": "Alternative Asset Managers",
+      "board": "obracapitalinc"
+    },
+    {
+      "name": "Schonfeld",
+      "type": "Hedge Funds",
+      "board": "schonfeld"
+    },
+    {
+      "name": "Aksia",
+      "type": "Asset Managers",
+      "board": "aksia"
+    },
+    {
+      "name": "Splitero",
+      "type": "Home equity & mortgage",
+      "board": "splitero"
+    },
+    {
+      "name": "Balyasny",
+      "type": "Hedge Funds",
+      "board": "balyasny"
+    },
+    {
+      "name": "VanEck",
+      "type": "Asset Managers",
+      "board": "vaneck"
+    },
+    {
+      "name": "Arcesium",
+      "type": "Fintech infrastructure",
+      "board": "arcesium"
+    },
+    {
+      "name": "Maverick Capital",
+      "type": "Hedge Funds",
+      "board": "maverickcapital"
+    },
+    {
+      "name": "Pagaya",
+      "type": "Capital markets & investing",
+      "board": "pagaya"
+    },
+    {
+      "name": "dv01",
+      "type": "Capital markets & investing",
+      "board": "dv01"
+    },
+    {
+      "name": "Figure",
+      "type": "Home equity & mortgage",
+      "board": "figure"
+    },
+    {
+      "name": "SoFi",
+      "type": "Consumer lending",
+      "board": "sofi"
+    },
+    {
+      "name": "Affirm",
+      "type": "Consumer lending",
+      "board": "affirm"
+    },
+    {
+      "name": "Upstart",
+      "type": "Consumer lending",
+      "board": "upstart"
+    },
+    {
+      "name": "Hometap",
+      "type": "Home equity & mortgage",
+      "board": "hometap"
+    },
+    {
+      "name": "Enova",
+      "type": "Consumer lending",
+      "board": "enova"
+    },
+    {
+      "name": "GoodLeap",
+      "type": "Home equity & mortgage",
+      "board": "goodleap"
+    },
+    {
+      "name": "Upgrade",
+      "type": "Consumer lending",
+      "board": "upgrade"
+    },
+    {
+      "name": "Carvana",
+      "type": "Auto finance",
+      "board": "carvana"
+    }
+  ],
+  "search": [
+    {
+      "name": "Citi",
+      "type": "Banks",
+      "url": "https://jobs.citi.com/search-jobs/securitization/287/1"
+    },
+    {
+      "name": "Fitch Ratings",
+      "type": "Rating Agencies",
+      "url": "https://careers.fitch.group/search/?q=structured"
+    },
+    {
+      "name": "Fitch Ratings",
+      "type": "Rating Agencies",
+      "url": "https://careers.fitch.group/search/?q=ABS"
+    },
+    {
+      "name": "New York Life",
+      "type": "Insurance & Reinsurance",
+      "url": "https://jobs.newyorklife.com/search/?q=structured"
+    },
+    {
+      "name": "Fitch Ratings",
+      "type": "Rating Agencies",
+      "url": "https://careers.fitch.group/search/?q=structured&startrow=25"
+    },
+    {
+      "name": "Fitch Ratings",
+      "type": "Rating Agencies",
+      "url": "https://careers.fitch.group/search/?q=CLO"
+    },
+    {
+      "name": "Fitch Ratings",
+      "type": "Rating Agencies",
+      "url": "https://careers.fitch.group/search/?q=RMBS"
+    },
+    {
+      "name": "Fitch Ratings",
+      "type": "Rating Agencies",
+      "url": "https://careers.fitch.group/search/?q=CMBS"
+    },
+    {
+      "name": "Fitch Ratings",
+      "type": "Rating Agencies",
+      "url": "https://careers.fitch.group/go/Fitch-Ratings/8975101/80/?q=&sortColumn=sort_location&sortDirection=desc"
+    },
+    {
+      "name": "BNP Paribas",
+      "type": "Banks",
+      "url": "https://group.bnpparibas/en/careers/all-job-offers/financial-and-technical-expertise/united-states"
+    },
+    {
+      "name": "Citi",
+      "type": "Banks",
+      "url": "https://jobs.citi.com/search-jobs/structured%20credit/287/1"
+    },
+    {
+      "name": "Citizens",
+      "type": "Banks",
+      "url": "https://jobs.citizensbank.com/search-jobs/securitization/288/1"
+    },
+    {
+      "name": "Bank of America",
+      "type": "Banks",
+      "url": "https://careers.bankofamerica.com/en-us/job-search/united-states/s-new-york"
+    },
+    {
+      "name": "Capital One",
+      "type": "Banks",
+      "url": "https://www.capitalonecareers.com/search-jobs/securitization/1732/1"
+    },
+    {
+      "name": "Moody’s",
+      "type": "Rating Agencies",
+      "url": "https://careers.moodys.com/en/search-jobs/structured%20finance/49841/1"
+    },
+    {
+      "name": "New York Life",
+      "type": "Insurance & Reinsurance",
+      "url": "https://jobs.newyorklife.com/search/?q=credit"
+    }
+  ],
+  "direct": [
+    {
+      "name": "Citi",
+      "type": "Banks",
+      "url": "https://jobs.citi.com/job/new-york/financing-and-securitization-analytics-vp/287/102163043632"
+    },
+    {
+      "name": "Barclays",
+      "type": "Banks",
+      "url": "https://search.jobs.barclays/job/new-york/securitized-products-origination-structurer/13015/104305591744"
+    },
+    {
+      "name": "Wells Fargo",
+      "type": "Banks",
+      "url": "https://www.wellsfargojobs.com/en/jobs/r-585195/senior-counsel-senior-avp-structured-products/"
+    },
+    {
+      "name": "Wells Fargo",
+      "type": "Banks",
+      "url": "https://www.wellsfargojobs.com/en/jobs/r-585203/senior-counsel-senior-avp-structured-products/"
+    },
+    {
+      "name": "Mizuho",
+      "type": "Banks",
+      "url": "https://mizuho.wd1.myworkdayjobs.com/en-US/mizuhoamericas/job/Investment---Corporate-Banking---Structured-Products-Structuring-and-Analytics---Associate_R7459"
+    },
+    {
+      "name": "BlackRock",
+      "type": "Asset Managers",
+      "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Securitized-Assets-Junior-PM--Financial-Institutions-Group---Associate_R264803"
+    },
+    {
+      "name": "Apollo",
+      "type": "Alternative Asset Managers",
+      "url": "https://athene.wd5.myworkdayjobs.com/Apollo_Careers/job/Product-Control-Associate---Apollo-Asset-Backed-Finance-Strategies_R254631"
+    },
+    {
+      "name": "Apollo",
+      "type": "Alternative Asset Managers",
+      "url": "https://athene.wd5.myworkdayjobs.com/en-GB/Apollo_Careers/job/El-Segundo-California/Associate--Consumer-ABF_R255303"
+    },
+    {
+      "name": "Ares Management",
+      "type": "Alternative Asset Managers",
+      "url": "https://aresmgmt.wd1.myworkdayjobs.com/en-US/External/job/Associate--Alternative-Credit--Asset-Management_R7328"
+    },
+    {
+      "name": "Blue Owl",
+      "type": "Alternative Asset Managers",
+      "url": "https://blueowl.wd1.myworkdayjobs.com/en-US/blueowl/job/Alternative-Credit--Investment-Professional_R-102249"
+    },
+    {
+      "name": "PGIM",
+      "type": "Asset Managers",
+      "url": "https://pru.wd5.myworkdayjobs.com/en-us/pgim_careers/job/pgim-credit---sr-associate--asset-backed-securities-research_r-124996"
+    },
+    {
+      "name": "New York Life",
+      "type": "Insurance & Reinsurance",
+      "url": "https://jobs.newyorklife.com/job/New-York-Senior-Director%2C-Research-and-Originations-NY-10001/1375499700/"
+    },
+    {
+      "name": "New York Life",
+      "type": "Insurance & Reinsurance",
+      "url": "https://jobs.newyorklife.com/job/New-York-CLO-Tranche-Analyst-NY-10001/1402402000/"
+    },
+    {
+      "name": "SMBC",
+      "type": "Banks",
+      "url": "https://careers.smbcgroup.com/smbc/job/New-York-Structured-Export-Finance%2C-Insurance-Associate-NY-10172/1444721700/"
+    },
+    {
+      "name": "Guggenheim",
+      "type": "Asset Managers",
+      "url": "https://guggenheim.wd1.myworkdayjobs.com/en-US/guggenheim_careers/job/New-York-City-NY--US/Associate---Vice-President---Credit-Analyst--Warehouse-Lending-Origination---Execution_15001"
+    },
+    {
+      "name": "Deutsche Bank",
+      "type": "Banks",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/ABS-US--Associate---Transportation_R0431837-1"
+    },
+    {
+      "name": "RBC Capital Markets",
+      "type": "Banks",
+      "url": "https://jobs.rbc.com/ca/en/job/RBCAA0088R0000164201EXTERNALENCA/Associate-Vice-President-Asset-Backed-Securities-Structuring"
+    },
+    {
+      "name": "Barings",
+      "type": "Asset Managers",
+      "url": "https://barings.wd1.myworkdayjobs.com/en-US/Barings/job/Analyst--Asset-Based-Finance_JR_006617-1"
+    },
+    {
+      "name": "Société Générale",
+      "type": "Banks",
+      "url": "https://careers.societegenerale.com/en/job-offers/structured-products-sales-associate-26000J1G-en"
+    },
+    {
+      "name": "S&P Global",
+      "type": "Rating Agencies",
+      "url": "https://careers.spglobal.com/jobs/333126"
+    },
+    {
+      "name": "Fitch Ratings",
+      "type": "Rating Agencies",
+      "url": "https://careers.fitch.group/job/New-York-Structured-Finance-Asset-Backed-Securities%2C-Analyst-New-York-NY/1416970133/"
+    },
+    {
+      "name": "Fitch Ratings",
+      "type": "Rating Agencies",
+      "url": "https://careers.fitch.group/job/New-York-Structured-Finance-Structured-Credit-%26-CLOs%2C-Senior-Analyst-%28New-York%29-NY/1400586733/"
+    },
+    {
+      "name": "JPMorgan Chase",
+      "type": "Banks",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799016"
+    },
+    {
+      "name": "Citi",
+      "type": "Banks",
+      "url": "https://jobs.citi.com/job/new-york/quantitative-analyst-mortgage-quant-avp/287/104479987072"
+    },
+    {
+      "name": "Goldman Sachs",
+      "type": "Banks",
+      "url": "https://higher.gs.com/roles/176868"
+    },
+    {
+      "name": "CIBC",
+      "type": "Banks",
+      "url": "https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Executive-Director--Head-of-ABS-Structuring_2610517"
+    },
+    {
+      "name": "UBS",
+      "type": "Banks",
+      "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&jobid=352482&partnerid=25008&siteid=5012"
+    },
+    {
+      "name": "RBC Capital Markets",
+      "type": "Banks",
+      "url": "https://jobs.rbc.com/ca/en/job/RBCAA0088R0000189662EXTERNALENCA/Analyst-Associate-Collateral-Analyst"
+    },
+    {
+      "name": "SMBC",
+      "type": "Banks",
+      "url": "https://careers.smbcgroup.com/smbc/job/New-York-Global-Sponsor-Coverage-Vice-President-NY-10172/1452967700/"
+    },
+    {
+      "name": "Santander",
+      "type": "Banks",
+      "url": "https://santander.wd3.myworkdayjobs.com/en-US/SantanderCareers/job/Madison-Ave-Corp/CIB-Asset-Backed-Securities--Associate---New-York_Req1586643"
+    },
+    {
+      "name": "Citizens",
+      "type": "Banks",
+      "url": "https://jobs.citizensbank.com/job/stamford/vp-asset-backed-securitization/288/93800732624"
+    },
+    {
+      "name": "PNC",
+      "type": "Banks",
+      "url": "https://careers.pnc.com/global/en/job/R242538"
+    },
+    {
+      "name": "Truist",
+      "type": "Banks",
+      "url": "https://careers.truist.com/us/en/job/TBJTBFUSR0121977EXTERNALENUS/Securitized-Products-Originations-Analyst-I"
+    },
+    {
+      "name": "Capital One",
+      "type": "Banks",
+      "url": "https://www.capitalonecareers.com/en/job/mclean/associate-specialty-underwriter-and-portfolio-manager-fig/1732/104401059184"
+    },
+    {
+      "name": "U.S. Bank",
+      "type": "Banks",
+      "url": "https://careers.usbank.com/global/en/job/UBNAGLOBAL20260029751EXTERNALENGLOBAL/Trust-Reporting-Analyst-Collateralized-Loan-Obligation"
+    },
+    {
+      "name": "Vanguard",
+      "type": "Asset Managers",
+      "url": "https://www.vanguardjobs.com/job/24081188/structured-products-trader-malvern-pa/"
+    },
+    {
+      "name": "Morningstar DBRS",
+      "type": "Rating Agencies",
+      "url": "https://morningstar.wd5.myworkdayjobs.com/morningstar/job/New-York/Structured-Finance-Analytics-Solutions--Senior-Analyst---New-York_AP-25998172"
+    },
+    {
+      "name": "Moody’s",
+      "type": "Rating Agencies",
+      "url": "https://careers.moodys.com/en/job/-/-/49841/103710268832"
+    },
+    {
+      "name": "Fidelity Investments",
+      "type": "Asset Managers",
+      "url": "https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Fixed-Income-Research-Analyst--Structured-Products_2132796-1"
+    },
+    {
+      "name": "Barings",
+      "type": "Asset Managers",
+      "url": "https://barings.wd1.myworkdayjobs.com/Barings/job/New-York-NY-United-States/Head-of-ABF-Surveillance_JR_006768"
+    },
+    {
+      "name": "Guggenheim Investments",
+      "type": "Asset Managers",
+      "url": "https://guggenheiminvestment.wd5.myworkdayjobs.com/External/job/Santa-Monica-CA/Structured-Credit---Analyst_JR-2025-100917"
+    },
+    {
+      "name": "Bain Capital",
+      "type": "Alternative Asset Managers",
+      "url": "https://baincapital.wd1.myworkdayjobs.com/external_private/job/XMLNAME-2027-Analyst--Liquid-Structured-Credit_REQ_108333-1"
+    },
+    {
+      "name": "Carlyle",
+      "type": "Alternative Asset Managers",
+      "url": "https://carlyle.wd1.myworkdayjobs.com/Carlyle/job/New-York-NY/Associate--Liquid-Credit-Research_R-00302"
+    },
+    {
+      "name": "Fortress",
+      "type": "Alternative Asset Managers",
+      "url": "https://fortress.wd503.myworkdayjobs.com/careers/job/new-york-new-york/valuations-analyst--associate---loan-pools---structured-products_0133"
+    },
+    {
+      "name": "Liberty Mutual Investments",
+      "type": "Insurance & Reinsurance",
+      "url": "https://searchjobs.libertymutualgroup.com/careers/job/618520064124-senior-analyst-real-estate-credit-liberty-mutual-investments-boston-massachusetts-united-states?domain=libertymutual.com&microsite=libertymutual.com"
+    },
+    {
+      "name": "Capital One",
+      "type": "Banks",
+      "url": "https://www.capitalonecareers.com/job/new-york/director-structuring-and-deal-management/1732/103576868032"
+    },
+    {
+      "name": "Apollo",
+      "type": "Alternative Asset Managers",
+      "url": "https://athene.wd5.myworkdayjobs.com/Apollo_Careers/job/New-York-New-York/Associate--Apollo-Capital-Solutions---DCM_R254836"
+    },
+    {
+      "name": "Citizens",
+      "type": "Banks",
+      "url": "https://jobs.citizensbank.com/job/stamford/associate-asset-backed-securitization/288/101923260352"
+    },
+    {
+      "name": "Moody’s",
+      "type": "Rating Agencies",
+      "url": "https://careers.moodys.com/fr-ca/emploi/new-york/avp-ratings/49841/103703029952"
+    },
+    {
+      "name": "BNP Paribas",
+      "type": "Banks",
+      "url": "https://group.bnpparibas/en/careers/job-offer/director-senior-credit-officer-securitization-sector"
+    },
+    {
+      "name": "Goldman Sachs",
+      "type": "Banks",
+      "url": "https://higher.gs.com/roles/153497"
+    },
+    {
+      "name": "Goldman Sachs",
+      "type": "Banks",
+      "url": "https://higher.gs.com/roles/167745"
+    },
+    {
+      "name": "Goldman Sachs",
+      "type": "Banks",
+      "url": "https://higher.gs.com/roles/189608"
+    },
+    {
+      "name": "Morningstar DBRS",
+      "type": "Rating Agencies",
+      "url": "https://morningstar.wd5.myworkdayjobs.com/morningstar/job/New-York/Assistant-Vice-President---Vice-President--Structured-Finance-Cash-Flow-Analytics---Development_REQ-058287-2"
+    },
+    {
+      "name": "U.S. Bank",
+      "type": "Banks",
+      "url": "https://usbank.wd1.myworkdayjobs.com/en-US/US_Bank_Careers/job/Trust-Reporting-Analyst---Collateralized-Loan-Obligation_2026-0029751"
+    },
+    {
+      "name": "Bank of America",
+      "type": "Banks",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26044974/analyst-associate-abs-research-associate-new-york-new-york-united-states"
+    },
+    {
+      "name": "Bank of America",
+      "type": "Banks",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26034643/credit-risk-manager-multiple-locations-esomprank-c3vqmxph9w-5"
+    },
+    {
+      "name": "BNP Paribas",
+      "type": "Banks",
+      "url": "https://group.bnpparibas/en/careers/job-offer/associate-mbs-quantitative-analyst"
+    },
+    {
+      "name": "BNP Paribas",
+      "type": "Banks",
+      "url": "https://group.bnpparibas/en/careers/job-offer/associate-afs-rmbs-origination-and-structuring"
+    },
+    {
+      "name": "BNP Paribas",
+      "type": "Banks",
+      "url": "https://group.bnpparibas/en/careers/job-offer/associate-global-trade-solutions-underwriter-structurer"
+    },
+    {
+      "name": "BNP Paribas",
+      "type": "Banks",
+      "url": "https://group.bnpparibas/en/careers/job-offer/vice-president-abs-credit-management"
+    },
+    {
+      "name": "Moody’s",
+      "type": "Rating Agencies",
+      "url": "https://careers.moodys.com/en/job/new-york/avp-ratings-sfg/49841/101099040880"
+    }
+  ],
+  "verified": [
+    {
+      "company": "BNP Paribas",
+      "type": "Banks",
+      "title": "Associate – MBS Quantitative Analyst",
+      "location": "New York, NY",
+      "url": "https://group.bnpparibas/en/careers/job-offer/associate-mbs-quantitative-analyst",
+      "pay": "$150,000–$185,000",
+      "description": "Build mortgage analytics and prepayment models for the agency MBS desk.",
+      "structured": true,
+      "institutionalCredit": false,
+      "focus": true,
+      "department": "",
+      "mode": "",
+      "posted": "",
+      "recheckBy": "2026-12-21"
+    },
+    {
+      "company": "BNP Paribas",
+      "type": "Banks",
+      "title": "Associate – AFS RMBS Origination and Structuring",
+      "location": "New York, NY",
+      "url": "https://group.bnpparibas/en/careers/job-offer/associate-afs-rmbs-origination-and-structuring",
+      "pay": "$150,000–$200,000",
+      "description": "Analyze mortgage collateral and support the diligence and execution of warehouse financings and securitizations.",
+      "structured": true,
+      "institutionalCredit": false,
+      "focus": true,
+      "department": "",
+      "mode": "",
+      "posted": "",
+      "recheckBy": "2026-12-21"
+    },
+    {
+      "company": "BNP Paribas",
+      "type": "Banks",
+      "title": "Vice President – ABS Credit Management",
+      "location": "New York, NY",
+      "url": "https://group.bnpparibas/en/careers/job-offer/vice-president-abs-credit-management",
+      "pay": "$225,000–$235,000",
+      "description": "Oversee ABS transactions through execution and monitoring, including portfolio performance reviews, stress testing, and profitability analysis.",
+      "structured": true,
+      "institutionalCredit": false,
+      "focus": true,
+      "department": "",
+      "mode": "",
+      "posted": "",
+      "recheckBy": "2026-12-21"
+    },
+    {
+      "company": "BNP Paribas",
+      "type": "Banks",
+      "title": "Director – Senior Credit Officer (Securitization Sector)",
+      "location": "New York, NY",
+      "url": "https://group.bnpparibas/en/careers/job-offer/director-senior-credit-officer-securitization-sector",
+      "pay": "",
+      "description": "Review securitization credit exposures and assess transaction and portfolio risk for the bank.",
+      "structured": true,
+      "institutionalCredit": false,
+      "focus": true,
+      "department": "",
+      "mode": "",
+      "posted": "",
+      "recheckBy": "2026-12-21"
+    },
+    {
+      "company": "BNP Paribas",
+      "type": "Banks",
+      "title": "Associate – Global Trade & Working Capital Solutions – Structuring",
+      "location": "New York, NY",
+      "url": "https://group.bnpparibas/en/careers/job-offer/associate-global-trade-solutions-underwriter-structurer",
+      "pay": "$125,000–$155,000",
+      "description": "Underwrite working-capital facilities and help structure collateral packages and transaction terms.",
+      "structured": false,
+      "institutionalCredit": true,
+      "focus": true,
+      "department": "",
+      "mode": "",
+      "posted": "",
+      "recheckBy": "2026-12-21"
+    }
+  ]
+}

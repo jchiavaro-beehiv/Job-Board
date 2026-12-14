@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Browse U.S. fintech, lending and capital markets jobs with listed compensation and direct application links.">
+<meta name="theme-color" content="#132f27">
+<title>The Credit Playbook Jobs | U.S. Fintech & Lending</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="job-filters.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="https://the-credit-playbook.beehiiv.com/"><span class="monogram" aria-hidden="true">CP</span>The Credit Playbook</a>
+    <a class="nav-link" href="https://the-credit-playbook.beehiiv.com/subscribe?utm_source=job_board&amp;utm_medium=website&amp;utm_campaign=fintech_jobs">Subscribe</a>
+  </div>
+</header>
+<main>
+  <div class="hero">
+    <div class="wrap hero-content">
+      <div>
+        <p class="section-label">U.S. JOB BOARD</p>
+        <h1>Fintech &amp;<br>capital markets jobs</h1>
+        <p class="dek">Explore roles across lenders, fintechs and capital markets firms. See employer-listed pay and apply directly.</p>
+      </div>
+      <aside class="signup">
+        <h2>Get The Credit Playbook</h2>
+        <p>Coverage of lending, funding and the fintechs building in credit.</p>
+        <a class="subscribe" href="https://the-credit-playbook.beehiiv.com/subscribe?utm_source=job_board&amp;utm_medium=website&amp;utm_campaign=fintech_jobs">Subscribe free</a>
+      </aside>
+    </div>
+  </div>
+  <section class="wrap board" aria-label="Job listings">
+    <form class="filters" role="search" id="filters">
+      <div class="search-group">
+        <label for="search">Search jobs</label>
+        <input type="search" id="search" placeholder="Try Affirm, credit risk or New York" autocomplete="off">
+      </div>
+      <div>
+        <label for="type">Company type</label>
+        <select id="type"><option value="">All company types</option></select>
+      </div>
+      <div>
+        <label for="company">Company</label>
+        <select id="company"><option value="">All companies</option></select>
+      </div>
+      <div>
+        <label for="scope">Role focus</label>
+        <select id="scope"><option value="">All role categories</option></select>
+      </div>
+      <div>
+        <label for="mode">Work arrangement</label>
+        <select id="mode"><option value="">All arrangements</option><option>Remote</option><option>Hybrid</option><option>Onsite</option></select>
+      </div>
+      <fieldset class="compensation" aria-describedby="pay-help">
+        <legend>Compensation range</legend>
+        <div class="pay-fields">
+          <div><label for="min-pay">Minimum ($)</label><input id="min-pay" type="number" min="0" step="any" inputmode="decimal" placeholder="Any"></div>
+          <div><label for="max-pay">Maximum ($)</label><input id="max-pay" type="number" min="0" step="any" inputmode="decimal" placeholder="Any"></div>
+          <div><label for="pay-unit">Pay period</label><select id="pay-unit"><option value="annual">Annual</option><option value="hourly">Hourly</option></select></div>
+          <label class="check"><input id="pay" type="checkbox"> Pay disclosed</label>
+        </div>
+        <p id="pay-help">Shows employer-listed USD ranges that overlap your range.</p>
+      </fieldset>
+    </form>
+    <div class="results">
+      <div>
+        <h2>Open roles</h2>
+        <p id="status" role="status" aria-live="polite">Loading jobs…</p>
+        <button type="button" id="show-category" hidden>Show full category</button>
+        <button type="button" id="reset" hidden>Clear filters</button>
+      </div>
+      <div class="sort">
+        <label for="sort">Sort by</label>
+        <select id="sort"><option value="relevant">Credit roles first</option><option value="recent">Recently posted</option><option value="company">Company name</option></select>
+      </div>
+    </div>
+    <div id="jobs" class="jobs"></div>
+    <div class="pagination"><button type="button" id="more" hidden>Show more jobs</button></div>
+    <noscript>Enable JavaScript to browse and filter job listings.</noscript>
+  </section>
+</main>
+<footer class="wrap footer">
+  <div>
+    <a class="brand" href="https://the-credit-playbook.beehiiv.com/"><span class="monogram" aria-hidden="true">CP</span>The Credit Playbook</a>
+    <p id="checked">Listings link to employer career pages.</p>
+  </div>
+  <p>Employer discovery includes <a href="https://www.forbes.com/lists/fintech50/">Forbes</a>, <a href="https://vault.com/fintech">Vault</a>, <a href="https://gap.how/fintechjobs">gap.how</a> and <a href="https://www.cbinsights.com/research/report/top-fintech-startups-2026/">CB Insights</a>.</p>
+</footer>
+<template id="job-template">
+  <article class="job">
+    <div class="job-main">
+      <div class="company-line"><span class="company"></span><span class="tag company-type"></span><span class="tag role-category"></span></div>
+      <h3></h3>
+      <p class="job-meta"></p>
+      <p class="description"></p>
+      <p class="date"></p>
+    </div>
+    <div class="job-aside">
+      <span class="salary"></span>
+      <a class="apply" target="_blank" rel="noopener noreferrer">View job</a>
+    </div>
+  </article>
+</template>
+</body>
+</html>
