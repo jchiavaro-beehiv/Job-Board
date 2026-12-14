@@ -32,11 +32,11 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Refresh job data
-        run: bash scripts/refresh-weekly.sh
+        run: bash credit-playbook-jobs/scripts/refresh-weekly.sh
 
       - name: Commit updated listings
         run: |
-          git add -- public/jobs.json public/structured-jobs.json public/gap-jobs.json
+          git add -- credit-playbook-jobs/public/jobs.json credit-playbook-jobs/public/structured-jobs.json credit-playbook-jobs/public/gap-jobs.json
           if git diff --cached --quiet; then
             echo "The job data matches the current snapshot."
           else
