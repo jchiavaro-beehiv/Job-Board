@@ -1,0 +1,52 @@
+name: Refresh the job board
+
+on:
+  schedule:
+    - cron: "17 8 * * 4"
+      timezone: America/New_York
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-job-board
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check deployment configuration
+        env:
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [[ "$VERCEL_DEPLOY_HOOK" != https://api.vercel.com/v1/integrations/deploy/* ]]; then
+            echo "::error::Set VERCEL_DEPLOY_HOOK to the production Deploy Hook URL in this repository's Actions secrets."
+            exit 1
+          fi
+
+      - name: Check out the default branch
+        uses: actions/checkout@v4
+
+      - name: Refresh job data
+        run: bash credit-playbook-jobs/scripts/refresh-weekly.sh
+
+      - name: Commit updated listings
+        run: |
+          git add -- credit-playbook-jobs/public/jobs.json credit-playbook-jobs/public/structured-jobs.json credit-playbook-jobs/public/gap-jobs.json
+          if git diff --cached --quiet; then
+            echo "The job data matches the current snapshot."
+          else
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh job board listings'
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
+
+      - name: Request a production deployment
+        env:
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          curl --fail --silent --show-error --max-time 45 --request POST --output /dev/null "$VERCEL_DEPLOY_HOOK"
+          echo "Vercel accepted the deployment request. Check Vercel Deployments for the result."

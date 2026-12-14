@@ -1,0 +1,144 @@
+Affirm|Consumer lending|g:affirm|affirm.com
+SoFi|Consumer lending|g:sofi|sofi.com
+Upstart|Consumer lending|g:upstart|upstart.com
+Upgrade|Consumer lending|g:upgrade,l:upgrade|upgrade.com
+Avant|Consumer lending|g:avant|avant.com
+Best Egg|Consumer lending|g:bestegg,l:bestegg|bestegg.com
+LendingClub|Consumer lending||lendingclub.com
+Earnest|Student lending|g:earnest|earnest.com
+College Ave|Student lending||collegeave.com
+Prosper Marketplace|Consumer lending|l:prosper,g:prosper|prosper.com
+Oportun|Consumer lending|g:oportun|oportun.com
+Possible Finance|Consumer lending|g:possiblefinance,a:possiblefinance|possiblefinance.com
+Tala|Consumer lending|l:tala,a:tala|tala.co
+Dave|Consumer lending|g:dave,a:dave|dave.com
+Albert|Consumer lending|g:albert,l:albert|albert.com
+Aven|Home equity & mortgage|a:aven,g:aven|aven.com
+Figure|Home equity & mortgage|g:figure,g:figurelending|figure.com
+Valon|Home equity & mortgage|g:valon|valon.com
+GoodLeap|Home equity & mortgage|l:goodleap,g:goodleap|goodleap.com
+Hometap|Home equity & mortgage|g:hometap|hometap.com
+Unlock|Home equity & mortgage|g:unlocktechnologies|unlock.com
+Rocket|Home equity & mortgage||myrocketcareer.com
+Pagaya|Capital markets & investing|g:pagaya|pagaya.com
+dv01|Capital markets & investing|g:dv01|dv01.co
+Clear Street|Capital markets & investing|g:clearstreet|clearstreet.io
+DriveWealth|Capital markets & investing|g:drivewealth|drivewealth.com
+Addepar|Capital markets & investing|g:addepar|addepar.com
+Fundrise|Capital markets & investing|l:fundrise,g:fundrise|fundrise.com
+iCapital Network|Capital markets & investing|g:icapitalnetwork,g:icapital|icapital.com
+Robinhood|Capital markets & investing|g:robinhood|robinhood.com
+OpenYield|Capital markets & investing|a:openyield|openyield.com
+Databento|Capital markets & investing|g:databento,a:databento|databento.com
+Maybern|Capital markets & investing|a:maybern,g:maybern|maybern.com
+Rogo|Capital markets & investing|a:rogo|rogo.ai
+Carta|Capital markets & investing|g:carta|carta.com
+AngelList|Capital markets & investing|l:angellist,a:angellist|angellist.com
+Bilt|Banking & cards|g:biltrewards,a:biltrewards|biltrewards.com
+Imprint|Banking & cards|a:imprint,g:imprint|imprint.co
+Cardless|Banking & cards|a:cardless,l:cardless|cardless.com
+Chime|Banking & cards|g:chime|chime.com
+Current|Banking & cards|g:current|current.com
+Lead Bank|Banking & cards|g:leadbank,a:leadbank|lead.bank
+Mercury|Banking & cards|g:mercury|mercury.com
+Varo Bank|Banking & cards|l:varobank,g:varomoney|varomoney.com
+Column|Banking & cards|a:column|column.com
+Brex|Banking & cards|g:brex|brex.com
+Flex|Business lending|a:flex,g:flex|flex.one
+Parafin|Business lending|a:parafin|parafin.com
+Fundbox|Business lending|g:fundbox|fundbox.com
+Bluevine|Business lending|g:bluevine|bluevine.com
+Wayflyer|Business lending|a:wayflyer,g:wayflyer|wayflyer.com
+Stripe|Payments|g:stripe|stripe.com
+Airwallex|Payments|a:airwallex,g:airwallex|airwallex.com
+Marqeta|Payments|g:marqeta|marqeta.com
+BILL|Payments|g:billcom|bill.com
+Melio|Payments|g:melio|meliopayments.com
+Remitly|Payments|g:remitly|remitly.com
+Payabli|Payments|a:payabli|payabli.com
+Justt|Payments|g:justt,a:justt|justt.ai
+Block|Payments|g:block,l:block|block.xyz
+Rain|Payments|a:rain|rain.xyz
+DailyPay|Payments|g:dailypay|dailypay.com
+Ramp|Fintech infrastructure|a:ramp|ramp.com
+Plaid|Fintech infrastructure|l:plaid,a:plaid,g:plaid|plaid.com
+Persona|Fintech infrastructure|a:persona,g:persona|withpersona.com
+Zip|Fintech infrastructure|a:zip,g:zip|ziphq.com
+Nova Credit|Fintech infrastructure|a:novacredit,l:novacredit,g:novacredit|novacredit.com
+Highnote|Fintech infrastructure|a:highnote,g:highnote|highnote.com
+Increase|Fintech infrastructure|a:increase|increase.com
+Salient|Fintech infrastructure|a:salient|trysalient.com
+Casap|Fintech infrastructure|a:casap|casap.com
+Candid Health|Fintech infrastructure|a:candidhealth|joincandidhealth.com
+Securitize|Digital assets|g:securitize,a:securitize|securitize.io
+Coinbase|Digital assets|g:coinbase|coinbase.com
+Gemini|Digital assets|g:gemini|gemini.com
+Fireblocks|Digital assets|g:fireblocks|fireblocks.com
+Circle|Digital assets|g:circle|circle.com
+Chainalysis|Digital assets|g:chainalysis,a:chainalysis|chainalysis.com
+Talos|Digital assets|a:talos,l:talos|talos.com
+Superstate|Digital assets|a:superstate,l:superstate|superstate.com
+Kalshi|Capital markets & investing|g:kalshi,a:kalshi|kalshi.com
+Betterment|Capital markets & investing|g:betterment|betterment.com
+Wealthfront|Capital markets & investing|l:wealthfront|wealthfront.com
+Public|Capital markets & investing|g:public,a:public,l:public|public.com
+Coalition|Insurance|g:coalition|coalitioninc.com
+Lemonade|Insurance|g:lemonade|lemonade.com
+Kin Insurance|Insurance|g:kininsurance|kin.com
+Root Insurance|Insurance|g:root,a:root|joinroot.com
+Pie Insurance|Insurance|g:pieinsurance|pieinsurance.com
+Cherry Technologies|Consumer lending|a:cherry|withcherry.com
+Sunbit|Consumer lending|g:sunbit|sunbit.com
+LendingPoint|Consumer lending|g:lendingpoint|lendingpoint.com
+Achieve|Consumer lending|g:achieve,l:achieve|achieve.com
+Happy Money|Consumer lending|g:happymoney,l:happymoney|happymoney.com
+Arivo|Auto lending||arivo.com
+Flexcar|Auto finance|g:flexcar|flexcar.com
+Carvana|Auto finance|g:carvana|carvana.com
+Mission Lane|Banking & cards|g:missionlane|missionlane.com
+Credible|Consumer lending|g:credible|credible.com
+Monarch|Personal finance|a:monarchmoney,g:monarchmoney|monarchmoney.com
+Esusu|Consumer lending|g:esusu,a:esusu|esusurent.com
+Castlelake|Capital markets & investing||castlelake.com
+Acorns|Personal finance|g:acorns,a:acorns|acorns.com
+Adyen|Payments|g:adyen|adyen.com
+Alkami|Banking & cards|g:alkami|alkami.com
+BitGo|Digital assets|g:bitgo|bitgo.com
+Kraken|Digital assets|a:kraken,g:kraken|kraken.com
+Consensys|Digital assets|g:consensys|consensys.io
+OpenSea|Digital assets|l:opensea,a:opensea|opensea.io
+Paxos|Digital assets|g:paxos|paxos.com
+Ripple|Digital assets|g:ripple|ripple.com
+Flywire|Payments|l:flywire,g:flywire|flywire.com
+Gusto|Fintech infrastructure|g:gusto|gusto.com
+Toast|Payments|g:toast|pos.toasttab.com
+Navan|Fintech infrastructure|g:navan|navan.com
+NerdWallet|Personal finance|g:nerdwallet|nerdwallet.com
+Stash|Capital markets & investing|g:stash|stash.com
+Vestwell|Capital markets & investing|g:vestwell|vestwell.com
+M1|Capital markets & investing|g:m1finance|m1.com
+GlossGenius|Payments|g:glossgenius|glossgenius.com
+LendingTree|Consumer lending|g:lendingtree|lendingtree.com
+Enova|Consumer lending|g:enova|enova.com
+Human Interest|Capital markets & investing|g:humaninterest|humaninterest.com
+Bretton AI|Fintech infrastructure|a:bretton,a:brettonai|bretton.ai
+Crossmint|Digital assets|a:crossmint|crossmint.com
+Bastion|Digital assets|a:bastion|bastion.com
+LayerZero|Digital assets|g:layerzerolabs,a:layerzerolabs|layerzero.network
+Tempo|Digital assets|a:tempo|tempo.xyz
+Evervault|Fintech infrastructure|a:evervault|evervault.com
+Greenboard|Fintech infrastructure|a:greenboard|greenboard.io
+Hebbia|Fintech infrastructure|g:hebbia,a:hebbia|hebbia.ai
+Rillet|Fintech infrastructure|a:rillet|rillet.com
+Reserv|Insurance|a:reserv,g:reserv|reserv.com
+Honeycomb Insurance|Insurance|a:honeycombinsurance,g:honeycombinsurance|honeycombinsurance.com
+Embat|Fintech infrastructure|a:embat|embat.io
+Basis|Fintech infrastructure|a:basis|basis.ai
+Campfire|Fintech infrastructure|a:campfire|campfire.ai
+Numeric|Fintech infrastructure|a:numeric|numeric.io
+Kastle|Home equity & mortgage|a:kastle|kastle.ai
+Nayya|Insurance|g:nayya,a:nayya|nayya.com
+Socure|Fintech infrastructure|g:socure|socure.com
+TIFIN|Capital markets & investing|g:tifin|tifin.com
+Tipalti|Payments|g:tipalti|tipalti.com
+PayPal|Payments||paypal.com
